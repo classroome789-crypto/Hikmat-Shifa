@@ -36,7 +36,7 @@ export function Hero() {
         </div>
         <div className="store-hero-image mx-auto w-full max-w-[280px] sm:max-w-sm lg:max-w-md">
           <div className="store-hero-image-frame relative aspect-[4/3] overflow-hidden rounded-2xl border border-white bg-white/70 shadow-sm sm:aspect-square sm:rounded-3xl">
-            <Image src="/hikmat-shifa-mark.png" alt="Hikmat-Shifa herbal care logo" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-4 sm:p-6" />
+            <Image src="/hikmat-shifa-brand.jpg" alt="HIKMAT-SHIFA herbal and natural care logo" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-4 sm:p-6" />
           </div>
         </div>
       </div>
