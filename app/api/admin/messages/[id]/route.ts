@@ -1,9 +1,10 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { getContactAdmin } from "@/lib/contact-admin";
+import { isSameOriginRequest } from "@/lib/request-origin";
 
 export async function PATCH(request: Request, context: { params: Promise<{ id: string }> }) {
-  if (request.headers.get("origin") !== new URL(request.url).origin) return NextResponse.json({ message: "Invalid origin." }, { status: 403 });
+  if (!isSameOriginRequest(request)) return NextResponse.json({ message: "Invalid origin." }, { status: 403 });
   try {
     if (!await getContactAdmin()) return NextResponse.json({ message: "Admin access required." }, { status: 403 });
     const { id } = await context.params;

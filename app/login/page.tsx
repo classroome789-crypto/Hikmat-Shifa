@@ -95,16 +95,16 @@ function LoginPageInner() {
               <div className="flex items-center gap-3">
                 <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
                   <Image
-                    src="/store-logo.svg"
-                    alt="Ecommerce Store"
+                    src="/hikmat-shifa-mark.png"
+                    alt="HIKMAT-SHIFA"
                     fill
                     className="object-contain p-2"
                     priority
                   />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-white">Ecommerce Store</p>
-                  <p className="text-xs text-slate-300">Bags & lifestyle store</p>
+                  <p className="text-sm font-semibold text-white">HIKMAT-SHIFA</p>
+                  <p className="text-xs text-slate-300">Herbal & natural care</p>
                 </div>
               </div>
 
@@ -181,15 +181,15 @@ function LoginPageInner() {
                 <div className="flex items-center gap-3">
                   <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-slate-200 bg-white">
                     <Image
-                      src="/store-logo.svg"
-                      alt="Ecommerce Store"
+                      src="/hikmat-shifa-mark.png"
+                      alt="HIKMAT-SHIFA"
                       fill
                       className="object-contain p-2"
                       priority
                     />
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-slate-900">Ecommerce Store</p>
+                    <p className="text-sm font-semibold text-slate-900">HIKMAT-SHIFA</p>
                     <p className="text-xs text-slate-500">Log in</p>
                   </div>
                 </div>
@@ -276,7 +276,7 @@ function LoginPageInner() {
               </form>
 
               <p className="mt-4 text-[11px] sm:text-xs text-center text-slate-500">
-                Logging in means you agree to receive order updates from Ecommerce Store
+                Logging in means you agree to receive order updates from HIKMAT-SHIFA
                 (no spam, only order info).
               </p>
 

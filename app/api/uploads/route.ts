@@ -2,10 +2,11 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { storageClient } from "@/lib/supabase-server";
+import { isSameOriginRequest } from "@/lib/request-origin";
 
 export async function POST(request: Request) {
   // Same-origin browser submissions only. Production stores should also add abuse protection.
-  if (request.headers.get("origin") !== new URL(request.url).origin) {
+  if (!isSameOriginRequest(request)) {
     return NextResponse.json({ message: "Invalid origin" }, { status: 403 });
   }
   if (Number(request.headers.get("content-length")) > 4 * 1024 * 1024) {

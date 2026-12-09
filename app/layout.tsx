@@ -9,45 +9,42 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Ecommerce Store",
-    template: "%s • Ecommerce Store",
+    default: "HIKMAT-SHIFA",
+    template: "%s • HIKMAT-SHIFA",
   },
-  description: "Ecommerce Store — premium essentials, simple shopping.",
-  applicationName: "Ecommerce Store",
+  description: "HIKMAT-SHIFA — herbal and natural care.",
+  applicationName: "HIKMAT-SHIFA",
   keywords: [
-    "Ecommerce Store",
-    "Ecommerce Store",
-    "Bags",
-    "Backpacks",
-    "Wallets",
-    "Ecommerce",
+    "HIKMAT-SHIFA",
+    "Herbal care",
+    "Natural care",
     "Pakistan",
     "Online Store",
   ],
   metadataBase: siteUrl(process.env.NEXT_PUBLIC_SITE_URL), // change to your real domain later
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png", // optional (add in /public if you want)
+    icon: "/hikmat-shifa-mark.png",
+    shortcut: "/hikmat-shifa-mark.png",
+    apple: "/hikmat-shifa-mark.png",
   },
   openGraph: {
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "HIKMAT-SHIFA",
+    description: "HIKMAT-SHIFA — herbal and natural care.",
     type: "website",
-    siteName: "Ecommerce Store",
+    siteName: "HIKMAT-SHIFA",
     images: [
       {
         url: "/og.png", // optional (add in /public if you want)
         width: 1200,
         height: 630,
-        alt: "Ecommerce Store",
+        alt: "Hikmat-Shifa herbal care logo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "HIKMAT-SHIFA",
+    description: "HIKMAT-SHIFA — herbal and natural care.",
     images: ["/og.png"], // optional
   },
 };
